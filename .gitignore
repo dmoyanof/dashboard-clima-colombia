@@ -1,0 +1,18 @@
+# Entorno virtual de Python (cada persona crea el suyo con requirements.txt)
+.venv/
+__pycache__/
+*.pyc
+
+# Datos intermedios: se regeneran con descargar_datos.py.
+# La app solo necesita data/datos_limpios.csv, que SÍ se sube.
+data/descargas/
+data/datos_crudos.csv
+
+# Archivos del sistema y editores
+.DS_Store
+.vscode/
+.idea/
+.playwright-mcp/
+
+# Secretos de Streamlit (por si algún día usas claves o contraseñas)
+.streamlit/secrets.toml

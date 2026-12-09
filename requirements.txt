@@ -1,0 +1,7 @@
+# Versiones exactas con las que se probó el proyecto.
+# Streamlit Cloud instala esto automáticamente al publicar la app.
+pandas==2.3.3
+numpy==2.2.6
+streamlit==1.65.0
+plotly==7.2.0
+requests==2.34.2
